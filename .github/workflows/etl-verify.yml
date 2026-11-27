@@ -1,0 +1,28 @@
+name: ETL Verify
+
+on:
+  push:
+    paths:
+      - 'etl/**'
+      - 'data/pilot/**'
+      - 'schema/**'
+  pull_request:
+    paths:
+      - 'etl/**'
+      - 'data/pilot/**'
+      - 'schema/**'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - name: Verify ETL checksums
+        run: npm run etl:verify
+      - name: Verify Fase 0 milestone
+        run: npm run verify:milestone
