@@ -1,0 +1,34 @@
+
+---
+
+### `CODE_OF_CONDUCT.md`
+
+```markdown
+# Código de Conducta
+
+## Nuestro compromiso
+
+Nos comprometemos a hacer de este proyecto un espacio libre de acoso para todas las personas, independientemente de edad, discapacidad, etnia, identidad de género, nivel de experiencia, nacionalidad, apariencia, raza, religión o identidad sexual.
+
+## Estándares
+
+Ejemplos de comportamiento que contribuyen a un ambiente positivo:
+- Lenguaje acogedor e inclusivo.
+- Respeto a diferentes puntos de vista.
+- Aceptar críticas constructivas.
+- Enfocarse en lo mejor para la comunidad.
+
+Ejemplos de comportamiento inaceptable:
+- Acoso, insultos, comentarios despectivos.
+- Ataques personales o políticos.
+- Publicación de información privada sin permiso.
+
+## Aplicación
+
+Reporta abusos a: conducta@atlas-cosmico.dev (placeholder, configurar con email real).
+
+Los maintainers revisarán y responderán en ≤ 72h.
+
+## Atribución
+
+Adaptado de [Contributor Covenant](https://www.contributor-covenant.org/) v2.1.
